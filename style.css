@@ -1,0 +1,26 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    color: #1f2430;
+}
+
+a{
+    text-decoration: none;
+}
+
+.btn{
+    background: #4f46e5;
+    color: #fff;
+    padding: 0.7rem 1.4rem;
+    border-radius: 8px;
+}
+
+.btn-outline{
+    background: transparent;
+    color: #4f46e5;
+    border: 2px solid #4f46e5;
+}
