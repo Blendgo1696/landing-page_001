@@ -3,6 +3,10 @@
 }
 
 body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    /* the above line to achieve sticky footer */
     margin: 0;
     font-family: system-ui, sans-serif;
     color: #1f2430;
@@ -36,7 +40,7 @@ a{
     gap: 1.5rem;
 }
 
-/* hero */
+/* Hero */
 
 .hero{
     display: flex;
@@ -61,4 +65,31 @@ a{
 .hero-actions{
     display: flex;
     gap: 1rem;
+}
+
+/* Features */
+.features{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 2rem;
+    /* justify-content: center;
+    align-items: center; */
+}
+
+.card{
+    flex: 1 1 250px;
+    background: #f4f4fb;
+    padding: 1.5rem;
+    border-radius: 12px;
+}
+
+main{
+    /* main take all the reminaing height */
+    flex: 1; 
+}
+.footer{
+    text-align: center;
+    padding: 1.5rem;
+    background: #f4f4fb
 }
